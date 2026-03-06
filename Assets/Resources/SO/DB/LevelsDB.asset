@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af265b5ae936f1144a1807740e2d8900, type: 3}
+  m_Name: LevelsDB
+  m_EditorClassIdentifier: Assembly-CSharp::LevelsDBSO
+  levels:
+    _serializedList:
+    - Key: 0
+      Value:
+        levelName: tutorial_level
+        sceneName: level0
+        timeToUnlockStars:
+          _serializedList:
+          - Key: 0
+            Value: 20
+          - Key: 1
+            Value: 30
+          - Key: 2
+            Value: 40
+          - Key: 3
+            Value: 50
+    - Key: 1
+      Value:
+        levelName: 1
+        sceneName: level1
+        timeToUnlockStars:
+          _serializedList:
+          - Key: 0
+            Value: 30
+          - Key: 1
+            Value: 40
+          - Key: 2
+            Value: 50
+          - Key: 3
+            Value: 60
+    - Key: 2
+      Value:
+        levelName: 2
+        sceneName: level2
+        timeToUnlockStars:
+          _serializedList:
+          - Key: 0
+            Value: 25
+          - Key: 1
+            Value: 35
+          - Key: 2
+            Value: 45
+          - Key: 3
+            Value: 55
+    - Key: 3
+      Value:
+        levelName: 3
+        sceneName: level3
+        timeToUnlockStars:
+          _serializedList:
+          - Key: 0
+            Value: 40
+          - Key: 1
+            Value: 50
+          - Key: 2
+            Value: 60
+          - Key: 3
+            Value: 70
+    - Key: 4
+      Value:
+        levelName: 4
+        sceneName: level4
+        timeToUnlockStars:
+          _serializedList:
+          - Key: 0
+            Value: 40
+          - Key: 1
+            Value: 50
+          - Key: 2
+            Value: 60
+          - Key: 3
+            Value: 70
+    - Key: 5
+      Value:
+        levelName: 5
+        sceneName: level5
+        timeToUnlockStars:
+          _serializedList:
+          - Key: 0
+            Value: 40
+          - Key: 1
+            Value: 50
+          - Key: 2
+            Value: 60
+          - Key: 3
+            Value: 70
+    - Key: 6
+      Value:
+        levelName: 6
+        sceneName: level6
+        timeToUnlockStars:
+          _serializedList:
+          - Key: 0
+            Value: 40
+          - Key: 1
+            Value: 50
+          - Key: 2
+            Value: 60
+          - Key: 3
+            Value: 70
+    - Key: 7
+      Value:
+        levelName: 7
+        sceneName: level7
+        timeToUnlockStars:
+          _serializedList:
+          - Key: 0
+            Value: 40
+          - Key: 1
+            Value: 50
+          - Key: 2
+            Value: 60
+          - Key: 3
+            Value: 70
