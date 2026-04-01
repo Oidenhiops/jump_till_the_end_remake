@@ -7,6 +7,7 @@ TagManager:
   - Gear
   - Enemy
   - Portal
+  - Ground
   layers:
   - Default
   - TransparentFX
