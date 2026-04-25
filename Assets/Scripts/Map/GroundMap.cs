@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class GroundMap : MapBase
 {
-    public override void OnHandlePlayerEnter(Collision2D collision, Vector2 bounceDirection)
+    public override void OnHandlePlayerEnter(RaycastHit2D collision, Vector2 bounceDirection)
     {
 
     }
